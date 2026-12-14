@@ -4851,12 +4851,14 @@ export function MatchCutStudio({
           )}
         </motion.div>
 
-        <p className="mt-3 text-[11px] text-zinc-500 text-center max-w-2xl z-10">
-          Match Cut Studio: <span className="text-zinc-300 font-semibold">1080p / 1440p MP4 Export (up to 60s)</span>,{" "}
-          <span className="text-zinc-300 font-semibold">48 Morphing Typefaces</span>,{" "}
-          <span className="text-zinc-300 font-semibold">Character-by-Character Reveal</span>, and{" "}
-          <span className="text-zinc-300 font-semibold">Full-Page Vertical Print Fill. </span>
-          <span className="text-zinc-300 font-semibold">
+        <div className="mt-3 text-[11px] text-zinc-500 text-center max-w-2xl z-10">
+          <p>
+            Match Cut Studio: <span className="text-zinc-300 font-semibold">1080p / 1440p MP4 Export (up to 60s)</span>,{" "}
+            <span className="text-zinc-300 font-semibold">48 Morphing Typefaces</span>,{" "}
+            <span className="text-zinc-300 font-semibold">Character-by-Character Reveal</span>, and{" "}
+            <span className="text-zinc-300 font-semibold">Full-Page Vertical Print Fill.</span>
+          </p>
+          <p className="mt-1 text-zinc-300 font-semibold">
             Made by{" "}
             <a
               href="https://x.com/Avishekk_"
@@ -4867,9 +4869,13 @@ export function MatchCutStudio({
               @Avishekk_
             </a>
             .
-          </span>
-          {isRecording && <span className="block mt-1 text-yellow-400">Exports may take some time.</span>}
-        </p>
+          </p>
+          {isRecording && (
+            <p className="mt-1 text-yellow-400" aria-live="polite">
+              Exports may take some time.
+            </p>
+          )}
+        </div>
       </main>
     </div>
   );
