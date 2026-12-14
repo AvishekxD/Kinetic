@@ -1,49 +1,58 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Kinetic UI Archive
 
-## Getting Started
+An experimental UI archive exploring expressive interfaces, motion, color, and sound. It currently includes a cinematic video-making studio and an interactive color-systems showcase.
 
-First, run the development server:
+## Experiments
+
+- **Match Cut Studio** — Create short narrative videos with animated typography, randomized custom photos, print-inspired effects, music, and foley. Export videos as MP4 at 1080p or 1440p.
+- **Light Systems** — Explore interactive color systems, contrast, and liquid-glass-inspired interface treatments.
+- **Under-construction landing page** — The home page is temporarily a maintenance screen while the archive is being developed.
+
+## Getting started
+
+### Requirements
+
+- Node.js 20.9 or later
+- npm
+
+### Run locally
 
 ```bash
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) and visit an experiment:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- [Match Cut Studio](http://localhost:3000/experiments/match-cut)
+- [Light Systems](http://localhost:3000/experiments/light-systems)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Project Checks
-
-Run the showcase checks and production build with:
+## Project commands
 
 ```bash
-npm run lint
+npm run dev              # Start the development server
+npm run build            # Create a production build
+npm start                # Serve the production build
 npm run test:light-systems
-npx tsc --noEmit
-npm run build
+npx tsc --noEmit         # Check TypeScript types
 ```
 
-The light-systems check type-checks the generated glass-card snippet and tests clipboard failure handling and custom HEX normalization.
+## Built with
 
-## Deploy on Vercel
+- Next.js 16 and React 19
+- TypeScript
+- Tailwind CSS 4
+- Framer Motion
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Project structure
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```text
+src/
+  app/                    # App Router pages and global styles
+  components/             # Experiment interfaces and shared UI
+  config/                 # Experiment metadata
+public/                   # Static images and assets
+scripts/                  # Project-specific checks
+```
+
+Made by [@Avishekk_](https://x.com/Avishekk_).
